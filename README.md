@@ -1,6 +1,6 @@
 <div align="center">
 
-![Animated banner](./assets/banner.svg)
+![Animated banner](./banner.svg)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=850&color=00FF41&center=true&vCenter=true&width=780&lines=V.+Sai+Kumar;B.Tech+IT+(AIML)+Student;Cybersecurity+%7C+Agentic+AI;Learn.+Build.+Test+Responsibly.)
 
@@ -81,7 +81,7 @@ $ cat learning.txt
 
 ## `07 // TERMINAL`
 
-![Terminal](./assets/terminal.svg)
+![Terminal](./terminal.svg)
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
@@ -98,3 +98,4 @@ $ cat learning.txt
 **Build quietly. Let the repositories make the noise.**
 
 ![Visitors](https://komarev.com/ghpvc/?username=saikumar243&color=00ff41&style=flat-square&label=VISITORS)
+
