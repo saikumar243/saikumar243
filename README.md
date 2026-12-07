@@ -49,10 +49,7 @@ My college assignments and practice code.
 
 ## `04 // GITHUB TELEMETRY`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saikumar243&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B0918&title_color=00FF41&icon_color=00D8FF&text_color=CBD5E1" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saikumar243&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B0918&title_color=00FF41&text_color=CBD5E1" height="165"/>
-</p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=saikumar243&theme=tokyonight&hide_border=true&background=0B0918&ring=00FF41&fire=00D8FF&currStreakLabel=00D8FF"/>
 </p>
