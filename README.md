@@ -39,7 +39,7 @@ I'm a B.Tech student in Information Technology (AI & ML) at Vel Tech University.
 ### MISSION 01 // CLEARGOV PORTAL
 [**cleargov_portal**](https://github.com/saikumar243/cleargov_portal)
 A web portal project I built while learning web development.
-`STACK: ADD YOUR TECH HERE`
+`STACK: HTML · CSS · JavaScript`
 
 ### MISSION 02 // COLLEGE CODINGS
 [**college_programming**](https://github.com/saikumar243/college_programming)
