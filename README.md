@@ -58,9 +58,7 @@ My college assignments and practice code.
 </p>
 
 ### Contribution snake
-![Snake animation](https://raw.githubusercontent.com/saikumar243/saikumar243/output/github-contribution-grid-snake.svg)
-
-*The snake appears after the GitHub Actions workflow runs once (Actions tab → "Generate Snake" → Run workflow).*
+![Snake animation](https://raw.githubusercontent.com/saikumar243/saikumar243/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
@@ -98,4 +96,3 @@ $ cat learning.txt
 **Build quietly. Let the repositories make the noise.**
 
 ![Visitors](https://komarev.com/ghpvc/?username=saikumar243&color=00ff41&style=flat-square&label=VISITORS)
-
