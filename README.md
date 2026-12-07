@@ -38,7 +38,7 @@ I'm a B.Tech student in Information Technology (AI & ML) at Vel Tech University.
 
 ### MISSION 01 // CLEARGOV PORTAL
 [**cleargov_portal**](https://github.com/saikumar243/cleargov_portal)
-A web portal project I built while learning web development.
+A ClearGov portal website that I built while learning web development.<br>
 `STACK: HTML · CSS · JavaScript`
 
 ### MISSION 02 // COLLEGE CODINGS
