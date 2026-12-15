@@ -20,7 +20,7 @@
 │ ROLE    : B.Tech IT (AIML) Student                           │
 │ COLLEGE : Vel Tech University                                │
 │ FOCUS   : Cybersecurity / Agentic AI                         │
-│ MODE    : BUILD / EXPLORE / LEARN                            │
+│ MODE    : EXPLORE / LEARN / BUILD                            │
 └──────────────────────────────────────────────────────────────┘
 ```
 
